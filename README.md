@@ -435,12 +435,12 @@ eu-adventure-gear-sales-analysis/
 
 <div align="center">
 
-**Your Name**
+**Silpi Kumari**
 
 <a href="https://github.com/shilpi09">
   <img src="https://img.shields.io/badge/GitHub-shilpi09-181717?style=for-the-badge&logo=github" alt="GitHub">
 </a>
-<a href="https://linkedin.com/in/your-profile">
+<a href="https://www.linkedin.com/in/shilpi-kumari-760259358?">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
 </a>
 
