@@ -1,0 +1,33 @@
+# Excel temp files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Power BI cache & temp
+*.pbix~
+*.pbix.tmp
+.pbix.cache
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
